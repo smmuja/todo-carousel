@@ -37,14 +37,6 @@ export function Carousel() {
 
   return (
     <>
-      {/* {images.map((img) => (
-        <div
-          className="flex justify-center
-        "
-        >
-          <img key={img.id} src={img.src} className="w-sm" />
-        </div>
-      ))} */}
       <img
         src={images[currentIndex].src}
         alt=""
@@ -55,6 +47,7 @@ export function Carousel() {
       <div className="flex gap-3 justify-center">
         {images.map((_, index) => (
           <button
+            onClick={() => setCurrentIndex(index)}
             key={index}
             className={`${
               currentIndex === index ? "bg-blue-700" : ""

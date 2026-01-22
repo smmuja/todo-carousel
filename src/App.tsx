@@ -181,10 +181,6 @@ function App() {
         onSubmit={selectedTodoId ? editTodo : addTodo}
         className="mt-3 text-left w-1/2"
       >
-        {/* <div className="flex flex-col">
-          <label htmlFor="id">Id</label>
-          <input id="id" className="border border-gray-400/50" type="number" />
-        </div> */}
         <div className="flex flex-col">
           <label htmlFor="task">Task</label>
           <input
@@ -196,15 +192,6 @@ function App() {
             className="border border-gray-400/50"
           />
         </div>
-        {/* <div className="flex flex-row gap-3 text-left">
-          <label htmlFor="done">Done</label>
-          <input
-            className="border border-gray-400/50"
-            type="checkbox"
-            id="done"
-            name="done"
-          />
-        </div> */}
 
         <button
           type="submit"
